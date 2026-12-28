@@ -5,3 +5,7 @@
   --md-primary-fg-color--dark: #0a4d33;
   --md-accent-fg-color: #1baf7a;
 }
+/* Ocultar el menú de navegación lateral izquierdo */
+.md-sidebar--primary {
+  display: none;
+}
