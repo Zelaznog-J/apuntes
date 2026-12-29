@@ -213,7 +213,12 @@ Ejemplo: tubería de PVC (C = 150), Q = 10 m³/h = 0,00278 m³/s, diámetro inte
 1. Q^1,852 = 0,00278^1,852 ≈ 1,84 × 10⁻⁵; D^4,87 = 0,063^4,87 ≈ 1,42 × 10⁻⁶; C^1,852 = 150^1,852 ≈ 10 700.
 2. J = 10,67 × 1,84 × 10⁻⁵ / (10 700 × 1,42 × 10⁻⁶) ≈ 0,0129 m/m, es decir 1,29 m por cada 100 m de tubería.
 3. Con L = 100 m, la pérdida por fricción en ese tramo es J × L ≈ 1,3 m.c.a.
-4. Si la misma tubería fuera de acero soldado (C = 120), J pasa a 0,0129 × (150/120)^1,852 ≈ 0,0195 m/m.
+4. Si la misma tubería fuera de acero soldado (C = 120)..
+-> J pasa a 0,0129 × (150/120)^1,852 ≈ 0,0195 m/m
+
+Si mantienes el mismo caudal y el mismo diámetro, pero cambias a acero soldado (C = 120), no hace falta recalcular todo desde cero: basta escalar J por la relación de rugosidades: J pasa a 0,0129 × (150/120)^1,852 ≈ 0,0195 m/m.  
+
+En 100 m de PVC (C = 150) pierdes cerca de 1,3 m.c.a., pero con el mismo caudal y diámetro en acero soldado (C = 120) la pérdida sube a ~0,0195 m/m (unos 1,95 m.c.a. cada 100 m, es decir, ~51 % más de roce). Por eso, si vas a usar un material más rugoso, o subes el diámetro o la bomba tendrá que entregar más presión.
 
 Ese J se usa después en cada tramo: en el lateral y el port se multiplica por L y por FSM (2.4 y 2.5), y en la matriz solo por L (2.6).
 
